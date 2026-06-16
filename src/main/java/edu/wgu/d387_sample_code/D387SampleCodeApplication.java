@@ -7,7 +7,7 @@ import org.springframework.context.annotation.ComponentScan;
 
 @SpringBootApplication
 public class D387SampleCodeApplication {
-
+//The Course Instructor is very nice
 	public static void main(String[] args) {
 		SpringApplication.run(D387SampleCodeApplication.class, args);
 	}
