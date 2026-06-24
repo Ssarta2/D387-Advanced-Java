@@ -16,7 +16,7 @@ import java.util.List;
 public class TimeController {
     @GetMapping("times")
     public ResponseEntity<List<String>> getTimes(){
-        List<String> str_out = DisplayTimes.displayTimes();
+        List<String> str_out = edu.wgu.d387_sample_code.locale.DisplayTimes.displayTimes();
         return ResponseEntity.ok(str_out);
     }
 }
